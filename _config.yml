@@ -1,0 +1,8 @@
+title: Jekyll Learning Site
+description: A small test site built with Jekyll and Markdown.
+theme: minima
+baseurl: "/jekyll-site"
+header_pages:
+  - about.md
+  - guide.md
+  - sample-data.md
